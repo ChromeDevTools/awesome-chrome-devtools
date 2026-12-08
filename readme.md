@@ -112,6 +112,7 @@ The DevTools UI is a web app speaking CDP over a WebSocket, so you can embed it 
 - [Web Component DevTools](https://chromewebstore.google.com/detail/web-component-devtools/gdniinfdlmmmjpnhgnkmfpffipenjljo) - Inspect, modify, and observe custom elements and shadow DOM on the page.
 - [Clockwork](https://chromewebstore.google.com/detail/clockwork/dmggabnehkmmfmdffgajcflpdjlnoemp?hl=en) - PHP application profiling and request inspection in DevTools.
 - [RailsPanel](https://chromewebstore.google.com/detail/railspanel/gjpfobpafnhjhbajcjgccbbdofdckggg?hl=en-US) - Ruby on Rails request and SQL profiling panel.
+- [JSON Viewer](https://neocortexai.in/json-viewer) - Format, pretty-print, validate, and edit JSON responses directly in Chrome.
 
 ## Alumni
 Old projects, likely not maintained any longer… But still cool.
