@@ -87,6 +87,7 @@ Pro-tip: flip on Chrome's built-in [Protocol Monitor](https://developer.chrome.c
 ### Browser Adapters
 - [devtools-remote-debugger](https://github.com/Nice-PLQ/devtools-remote-debugger) - Debug a webpage remotely via a CDP agent implemented in client-side JS.
 - [Inspect](https://inspect.dev/) - Use DevTools against iOS and Android browsers and WebViews. **(closed source)**
+- [OLEG x402 MCP Tools & FORED.ID Audit](https://x402.fored.id) - 435+ live Model Context Protocol (MCP) developer, security, and web audit tools with pay-per-call x402 API and instant web security/SEO reports ([fored.id/audit](https://fored.id/audit)).
 
 
 ## Using DevTools frontend with other platforms
