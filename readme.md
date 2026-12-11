@@ -56,6 +56,7 @@ Pro-tip: flip on Chrome's built-in [Protocol Monitor](https://developer.chrome.c
 - JavaScript/Node.js: [chrome-remote-interface](https://github.com/cyrus-and/chrome-remote-interface) - Low-level CDP client
 - Rust: [chromiumoxide](https://github.com/mattsse/chromiumoxide) - Async/tokio library with generated types
 - Rust: [Rust Headless Chrome](https://github.com/rust-headless-chrome/rust-headless-chrome) - High-level headless Chrome client
+- Rust: [ap (agent-primitives)](https://github.com/xgbtxy/ap) - Single-binary Rust CLI and MCP server with a built-in CDP client (`ap probe cdp`) for DOM, console, and network inspection, session export, and headless browser verification.
 - Java: [chrome-devtools-java-client](https://github.com/kklisura/chrome-devtools-java-client) - Low-level protocol client
 - Java: [jvppeteer](https://github.com/fanyong920/jvppeteer) - Headless Chrome for Java
 - Python: [Zendriver](https://github.com/cdpdriver/zendriver) - Async CDP browser automation
