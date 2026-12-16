@@ -82,6 +82,7 @@ Pro-tip: flip on Chrome's built-in [Protocol Monitor](https://developer.chrome.c
 - [Webcmd](https://github.com/agentrhq/webcmd) - Compiles site navigation into deterministic per-site CLI commands for AI agents.
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay over CDP.
 - [bdg](https://github.com/szymdzum/browser-debugger-cli) - Persistent background CDP session exposing DOM, network, console, and raw protocol methods as shell commands.
+- [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) - Runs separate local Chromium processes for each test role and exposes a CDP endpoint per profile.
 
 
 ### Browser Adapters
