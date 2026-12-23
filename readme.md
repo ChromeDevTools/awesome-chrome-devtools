@@ -87,6 +87,7 @@ Pro-tip: flip on Chrome's built-in [Protocol Monitor](https://developer.chrome.c
 ### Browser Adapters
 - [devtools-remote-debugger](https://github.com/Nice-PLQ/devtools-remote-debugger) - Debug a webpage remotely via a CDP agent implemented in client-side JS.
 - [Inspect](https://inspect.dev/) - Use DevTools against iOS and Android browsers and WebViews. **(closed source)**
+- [Diting](https://github.com/yinnho/diting) - Standalone Rust + V8 headless browser engine implementing a native CDP backend (Playwright/Puppeteer `connectOverCDP`, V8 Inspector domains, and the `WebMCP` domain) without Chromium.
 
 
 ## Using DevTools frontend with other platforms
